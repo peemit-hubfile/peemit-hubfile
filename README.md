@@ -22,12 +22,12 @@
 
 | โปรเจกต์ | รายละเอียด | Demo |
 |---|---|---|
-| **[LIVERA SPACE](https://github.com/peemit-hubfile/LIVERA-SPACE)** | เว็บสตูดิโอออกแบบภายในสองภาษา พร้อม Project Brief Builder · Next.js | [▶ เปิดดู](https://livera-space.vercel.app) |
-| **[Kai Koo Garden](https://github.com/peemit-hubfile/Kai-Koo-Garden)** | ตลาดต้นไม้แบบ mobile-first พร้อม AI ช่วยค้นหาและระบุพันธุ์ไม้ · Next.js 16 | [▶ เปิดดู](https://web-formlane-studio.vercel.app) |
+| **[LIVERA SPACE](https://github.com/peemit-hubfile/LIVERA-SPACE)** | เว็บสตูดิโอออกแบบภายในสองภาษา พร้อม Project Brief Builder · Next.js | [Live↗](https://livera-space.vercel.app) |
+| **[Kai Koo Garden](https://github.com/peemit-hubfile/Kai-Koo-Garden)** | ตลาดต้นไม้แบบ mobile-first พร้อม AI ช่วยค้นหาและระบุพันธุ์ไม้ · Next.js 16 | [Live↗](https://web-formlane-studio.vercel.app) |
 | **[Clay & Stone Redesign](https://github.com/peemit-hubfile/clay-and-stone-redesign)** | ข้อเสนอรีดีไซน์เว็บไซต์แบรนด์สถาปัตยกรรม พร้อม design system · Vite | — |
-| **[ORST Website](https://github.com/peemit-hubfile/ORST-Website)** | ต้นแบบเว็บไซต์หน่วยงานภาครัฐ เนื้อหาแบบ JSON + block library | [▶ เปิดดู](https://peemit-hubfile.github.io/ORST-Website/) |
-| **[Agency Experience Platform](https://github.com/peemit-hubfile/DesignStateAuditOffice)** | ต้นแบบ UX แพลตฟอร์มการตรวจเงินแผ่นดินครบ 13 ระบบ (WCAG 2.2 AA) | [▶ เปิดดู](https://peemit-hubfile.github.io/DesignStateAuditOffice/) |
-| **[NeuraScreen](https://github.com/peemit-hubfile/parkinson-screening)** | ต้นแบบระบบคัดกรองโรคพาร์กินสันด้วย AI | [▶ เปิดดู](https://peemit-hubfile.github.io/parkinson-screening/) |
+| **[ORST Website](https://github.com/peemit-hubfile/ORST-Website)** | ต้นแบบเว็บไซต์หน่วยงานภาครัฐ เนื้อหาแบบ JSON + block library | [Live↗](https://peemit-hubfile.github.io/ORST-Website/) |
+| **[Agency Experience Platform](https://github.com/peemit-hubfile/DesignStateAuditOffice)** | ต้นแบบ UX แพลตฟอร์มการตรวจเงินแผ่นดินครบ 13 ระบบ (WCAG 2.2 AA) | [Live↗](https://peemit-hubfile.github.io/DesignStateAuditOffice/) |
+| **[NeuraScreen](https://github.com/peemit-hubfile/parkinson-screening)** | ต้นแบบระบบคัดกรองโรคพาร์กินสันด้วย AI | [Live↗](https://peemit-hubfile.github.io/parkinson-screening/) |
 
 ## 🧩 โปรเจกต์อื่น ๆ
 
@@ -45,4 +45,4 @@
 - **Deploy**: Vercel, GitHub Pages
 
 ---
-<p align="center"><i>💡 ดูเดโมได้จากลิงก์ ▶ ในตาราง ทุกโปรเจกต์เปิดใช้งานบนเบราว์เซอร์ได้ทันที</i></p>
+<p align="center"><i>💡 ดูเดโมได้จากลิงก์ Live↗ ในตาราง ทุกโปรเจกต์เปิดใช้งานบนเบราว์เซอร์ได้ทันที</i></p>
