@@ -1,48 +1,49 @@
-<h1 align="center">สวัสดี! 👋 ยินดีต้อนรับสู่ peemit-hubfile</h1>
+# Sittisak Promtara
 
-<p align="center">
-  <b>UX/UI Design × Web Development</b><br/>
-  ออกแบบและสร้างเว็บแอปที่ใช้งานได้จริง ตั้งแต่ระบบภาครัฐ สุขภาพ การศึกษา ไปจนถึงเว็บไซต์แบรนด์
-</p>
+**UX/UI Lead · Product Designer · AI & Frontend**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
+I design digital products that make complex business workflows easier to use.
 
----
+With 5+ years of experience, I work across enterprise product design, frontend development, and AI-assisted prototyping — connecting user needs, business goals, and technical implementation.
 
-## ✨ ผลงานเด่น
+**[Portfolio](https://product-design-portfolio-inky.vercel.app)** · **[Email](mailto:peem.itbuu@gmail.com)**
 
-| โปรเจกต์ | รายละเอียด | Demo |
+## What I Do
+
+- Enterprise Product Design
+- UX/UI Design & Design Leadership
+- Design Systems & Responsive Interfaces
+- AI-Assisted Rapid Prototyping
+- Frontend Development
+- Deep Learning & Computer Vision
+
+## Selected Projects
+
+| Project | Focus | Links |
 |---|---|---|
-| **[LIVERA SPACE](https://github.com/peemit-hubfile/LIVERA-SPACE)** | เว็บสตูดิโอออกแบบภายในสองภาษา พร้อม Project Brief Builder · Next.js | [Live↗](https://livera-space.vercel.app) |
-| **[Kai Koo Garden](https://github.com/peemit-hubfile/Kai-Koo-Garden)** | ตลาดต้นไม้แบบ mobile-first พร้อม AI ช่วยค้นหาและระบุพันธุ์ไม้ · Next.js 16 | [Live↗](https://web-formlane-studio.vercel.app) |
-| **[Clay & Stone Redesign](https://github.com/peemit-hubfile/clay-and-stone-redesign)** | ข้อเสนอรีดีไซน์เว็บไซต์แบรนด์สถาปัตยกรรม พร้อม design system · Vite | — |
-| **[ORST Website](https://github.com/peemit-hubfile/ORST-Website)** | ต้นแบบเว็บไซต์หน่วยงานภาครัฐ เนื้อหาแบบ JSON + block library | [Live↗](https://peemit-hubfile.github.io/ORST-Website/) |
-| **[Agency Experience Platform](https://github.com/peemit-hubfile/DesignStateAuditOffice)** | ต้นแบบ UX แพลตฟอร์มการตรวจเงินแผ่นดินครบ 13 ระบบ (WCAG 2.2 AA) | [Live↗](https://peemit-hubfile.github.io/DesignStateAuditOffice/) |
-| **[NeuraScreen](https://github.com/peemit-hubfile/parkinson-screening)** | ต้นแบบระบบคัดกรองโรคพาร์กินสันด้วย AI | [Live↗](https://peemit-hubfile.github.io/parkinson-screening/) |
+| **AI Triage** | Emergency department workflow · PoC | [Repo](https://github.com/peemit-hubfile/AI-Triage) |
+| **NeuraScreen** | AI-assisted Parkinson's screening · PoC | [Repo](https://github.com/peemit-hubfile/parkinson-screening) · [Demo](https://peemit-hubfile.github.io/parkinson-screening/) |
+| **Agency Experience Platform** | Enterprise UX & accessibility | [Repo](https://github.com/peemit-hubfile/DesignStateAuditOffice) · [Demo](https://peemit-hubfile.github.io/DesignStateAuditOffice/) |
+| **LIVERA SPACE** | Bilingual website & project brief builder | [Repo](https://github.com/peemit-hubfile/LIVERA-SPACE) · [Demo](https://livera-space.vercel.app) |
+| **Kai Koo Garden** | Mobile-first marketplace concept | [Repo](https://github.com/peemit-hubfile/Kai-Koo-Garden) · [Demo](https://web-formlane-studio.vercel.app) |
 
-## 🧩 โปรเจกต์อื่น ๆ
+## Research
 
-| หมวด | โปรเจกต์ |
-|---|---|
-| 🏥 **สุขภาพ** | [AI-Triage](https://github.com/peemit-hubfile/AI-Triage): ระบบคัดกรองผู้ป่วยแบบ realtime (Node.js + WebSocket) |
-| 🏛️ **ภาครัฐ / องค์กร** | [Defense Coop Market](https://github.com/peemit-hubfile/Defense-Cooperative-Online-System) · [TOR Clause Library](https://github.com/peemit-hubfile/TORClauseLibrary) |
-| 🎓 **การศึกษา** | [Smart Science Classroom](https://github.com/peemit-hubfile/science-classroom-demo): ห้องเรียนวิทยาศาสตร์ประถม–ม.ต้น |
-| 🧮 **เครื่องมือ** | [Expense Recording System](https://github.com/peemit-hubfile/ExpenseRecordingSystem): บันทึกรายรับ-รายจ่าย งวดงาน และหุ้น |
+Master's research in Deep Learning and Computer Vision for rice leaf disease detection.
 
-## 🛠️ สิ่งที่ถนัด
-- **UX/UI Design**: design system, prototype, accessibility (WCAG), เว็บสองภาษา TH/EN
-- **Frontend**: Next.js, React, TypeScript, Tailwind CSS
-- **Backend & Integration**: Node.js, REST/WebSocket, LINE OA, AI integration
-- **Deploy**: Vercel, GitHub Pages
+Gold Medal Research Award · IEEE Xplore Publication
 
----
-<p align="center"><i>💡 ดูเดโมได้จากลิงก์ Live↗ ในตาราง ทุกโปรเจกต์เปิดใช้งานบนเบราว์เซอร์ได้ทันที</i></p>
+## Tools & Technologies
+
+**Design:** Figma, Design Systems, UX Research, Prototyping
+
+**Development:** React, Next.js, TypeScript, Tailwind CSS, Node.js
+
+**AI & Research:** Python, YOLOv8, Computer Vision, Prompt Engineering
+
+## Connect
+
+- Portfolio: [product-design-portfolio-inky.vercel.app](https://product-design-portfolio-inky.vercel.app)
+- Email: [peem.itbuu@gmail.com](mailto:peem.itbuu@gmail.com)
+
+Based in Bangkok, Thailand.
