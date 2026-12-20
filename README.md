@@ -6,7 +6,7 @@ I design digital products that make complex business workflows easier to use.
 
 With 5+ years of experience, I work across enterprise product design, frontend development, and AI-assisted prototyping — connecting user needs, business goals, and technical implementation.
 
-**[Portfolio](https://product-design-portfolio-inky.vercel.app)** · **[Email](mailto:peem.itbuu@gmail.com)**
+**[Portfolio](https://product-design-portfolio-inky.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/sittisak-promtara-16833a1ab/)** · **[Email](mailto:peem.itbuu@gmail.com)**
 
 ## What I Do
 
@@ -44,6 +44,7 @@ Gold Medal Research Award · IEEE Xplore Publication
 ## Connect
 
 - Portfolio: [product-design-portfolio-inky.vercel.app](https://product-design-portfolio-inky.vercel.app)
+- LinkedIn: [sittisak-promtara](https://www.linkedin.com/in/sittisak-promtara-16833a1ab/)
 - Email: [peem.itbuu@gmail.com](mailto:peem.itbuu@gmail.com)
 
 Based in Bangkok, Thailand.
